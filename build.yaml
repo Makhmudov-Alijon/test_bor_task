@@ -1,0 +1,8 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          exclude:
+            - lib/core/di/injector.config.dart
+            - lib/core/di/**/*.config.dart
